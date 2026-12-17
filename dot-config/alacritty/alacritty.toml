@@ -31,4 +31,10 @@ style = "Bold Italic"
 #italic.family = "Cascadia Code PL"
 #bold_italic.family = "Cascadia Code PL"
 
+[keyboard]
+bindings = [
+  { key = "Tab", mods = "Control", chars = "\\x1b[27;5;9~"},
+
+  { key = "Tab", mods = "Control|Shift", chars = "\\x1b[27;6;9~" },
+]
 
