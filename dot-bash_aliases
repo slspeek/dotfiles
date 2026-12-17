@@ -4,6 +4,7 @@ alias afs='apt-file search'
 alias bat='batcat'
 alias clip='xclip -selection clipboard -i'
 alias fd=fdfind
+alias lg=lazygit
 if [ -z "$VIRTUAL_TERMINAL" ]; then
     alias la='lsd -a'
     alias ll='lsd -l'
@@ -15,5 +16,10 @@ alias show='apt show'
 alias t=tmux
 alias udb='echo user-db:user>/tmp/profile && 
     DCONF_PROFILE=/tmp/profile dconf dump /|less'
+if command -v nix &> /dev/null; then
+    alias nvim="nix run github:slspeek/nvf"
+fi
+alias vim=nvim
+alias vi=nvim
 alias v=nvim
 alias why='aptitude why'
